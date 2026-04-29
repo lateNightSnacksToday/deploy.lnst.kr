@@ -1,0 +1,12 @@
+{
+    "compilerOptions": {
+        "strict": true,
+        "target": "es2015",
+        "module": "NodeNext",
+        "moduleResolution": "nodenext",
+        "typeRoots": ["./node_modules/@types", "./src/types"],
+        "types": ["node"],
+        "lib": ["ES2022"],
+        "skipLibCheck": true
+    }
+}
